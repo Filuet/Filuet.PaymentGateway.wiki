@@ -15,7 +15,7 @@ Filuet.Checkout is a payment gateway of Filuet that provides payments in the cou
 Filuet.Checkout payment flow consists of several consecutive steps:
 
 1. [Get auth token](/Filuet/Filuet.PaymentGateway/wiki/Authentication)
-2. Create Transaction
+2. [Create Transaction](/Filuet/Filuet.PaymentGateway/wiki/Transaction)
 3. Generate Payment link / QR code
 4. Pay by card / by QR
 5. Send callback request to the consumer and schedule long-term confirmation if the consumer doesn't respond
