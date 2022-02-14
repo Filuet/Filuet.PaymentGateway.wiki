@@ -17,7 +17,14 @@ Depending on the country of payment, the buyer can be redirected to 4 bank pages
 |---|---|
 |![image](https://user-images.githubusercontent.com/13364181/153841810-3b926245-6ca6-44e6-b4bf-bd889ffe2500.png)|![image](https://user-images.githubusercontent.com/13364181/153841875-c051c393-d6f1-4325-9588-dda689ec9994.png)|
 
+### Cambodia
+
+[Payway](https://www.payway.com.kh/) provides with QR code that can be read in the ABA Bank mobile application:
+<br/><br/>
+![image](https://user-images.githubusercontent.com/13364181/153843230-b72ff1c1-0a3c-46b3-b161-e380bdfe4810.png)
+
 ### Georgia
-|demo|production|
-|---|---|
-|![image](https://user-images.githubusercontent.com/13364181/153842243-4cd2da69-51a5-449a-acde-4a3560ba678f.png)||
+![image](https://user-images.githubusercontent.com/13364181/153842243-4cd2da69-51a5-449a-acde-4a3560ba678f.png)
+
+### Uzbekistan
+![image](https://user-images.githubusercontent.com/13364181/153842622-bc9d2fd4-fea7-4f22-9647-53c399f2ec03.png)
