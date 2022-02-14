@@ -1,4 +1,4 @@
-Depending on the country of payment, the buyer can be redirected to 6 bank pages:
+Depending on the country of payment, the buyer can be redirected to the web-pages below or generate a QR code:
 
 ### Armenia
 | demo | production |
