@@ -77,4 +77,4 @@ To specify callback behavior use the request:
 - **NotificationChekpoints**: if the consumer doesn't respond to Filuet.Checkout, the system will make several attempts after T1, T2, T3... minutes to commit the callback. The notification process stops after the first successful request (code 200 received)
 - **ImmediateAttemptsQty** is the number of requests to be sent immediately. The notification process stops after the first successful request (code 200 received)
 
-`Important! After the URIs were specified you can find them in your` [Filuet.Checkout setting](/Filuet/Filuet.PaymentGateway/wiki/User-settings)
+`Important` After the URIs were specified you can find them in your [Filuet.Checkout setting](/Filuet/Filuet.PaymentGateway/wiki/User-settings)
