@@ -2,14 +2,14 @@ Welcome to **Filuet.Checkout** wiki!
 
 Filuet.Checkout is a payment gateway of Filuet that provides payments in the countries below:
 
-* Azerbaijan
-* Armenia
-* Cambodia
-* Estonia
-* Georgia
-* Latvia
-* Lithuania
-* Uzbekistan
+* [Azerbaijan](https://www.kapitalbank.az/)
+* [Armenia](https://www.inecobank.am/)
+* [Cambodia](https://www.payway.com.kh/)
+* [Estonia](https://klix.app/)
+* [Georgia](https://unipay.com/)
+* [Latvia](https://klix.app/)
+* [Lithuania](https://klix.app/)
+* [Uzbekistan](https://business.payme.uz/uz)
 
 ## Payment flow
 Filuet.Checkout payment flow consists of several consecutive steps:
