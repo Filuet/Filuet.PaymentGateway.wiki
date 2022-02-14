@@ -1,4 +1,4 @@
-Depending on the country of payment, the buyer can be redirected to 4 bank pages:
+Depending on the country of payment, the buyer can be redirected to 6 bank pages:
 
 ### Armenia
 | demo | production |
