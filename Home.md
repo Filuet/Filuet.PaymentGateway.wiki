@@ -18,8 +18,8 @@ Filuet.Checkout payment flow consists of several consecutive steps:
 2. [Create Transaction](/Filuet/Filuet.PaymentGateway/wiki/Transaction)
 3. [Generate Payment link / QR](/Filuet/Filuet.PaymentGateway/wiki/Get-Payment-link-or-QR-with-payment-link)
 4. [Pay by card / by QR](/Filuet/Filuet.PaymentGateway/wiki/Payment)
-5. Send callback request to the consumer and schedule long-term confirmation if the consumer doesn't respond
-6. Redirect customer browser to your website
+5. Send [callback request](/Filuet/Filuet.PaymentGateway/wiki/Callback-and-redirection#callback) to the consumer and schedule long-term confirmation if the consumer doesn't respond
+6. [Redirect](/Filuet/Filuet.PaymentGateway/wiki/Callback-and-redirection#redirection) customer browser to your website
 
 ![image](https://user-images.githubusercontent.com/13364181/153576832-4def4e70-4653-4941-9849-ae0fa80441c2.png)
 
