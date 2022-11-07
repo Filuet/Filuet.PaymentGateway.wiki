@@ -14,6 +14,8 @@
 ## Payment flow
 Filuet.Checkout payment flow consists of several consecutive steps:
 
+:warning: Contact your manager to get API addresses and issue credentials
+
 1. [Get auth token](/Filuet/Filuet.PaymentGateway/wiki/Authentication)
 2. [Create transaction](/Filuet/Filuet.PaymentGateway/wiki/Transaction)
 >2.1. Optional: [recurring payments](https://github.com/Filuet/Filuet.PaymentGateway/wiki/Recurring-payments)
