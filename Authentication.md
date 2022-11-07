@@ -1,21 +1,21 @@
 The system is for the use of authenticated users only.<br>
 Call the request below to get Bearer token. The token's validity is for 3 hours:
 
->`[Post] https://{baseUrl}/api/v1/authentication/login`
-> ##### body
->``` json
->{
->    "username": "foo",
->    "password": "bar"
->}
->```
-> ##### response
->``` json
->{
->    "token": "eyJhbGciOiJIUzI1NiIsInR...",
->    "expiration": "2021-09-05T16:32:25.8465464+00:00"
->}
->```
+`[Post] https://{baseUrl}/api/v1/authentication/login`
+ ##### body
+``` json
+{
+    "username": "foo",
+    "password": "bar"
+}
+```
+ ##### response
+``` json
+{
+    "token": "eyJhbGciOiJIUzI1NiIsInR...",
+    "expiration": "2021-09-05T16:32:25.8465464+00:00"
+}
+```
 
 Apply this token to further requests e.g.
 
