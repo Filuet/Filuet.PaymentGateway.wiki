@@ -1,5 +1,3 @@
-Welcome to **Filuet.Checkout** wiki!
-
 Filuet.Checkout is a payment gateway of Filuet that provides payments in the countries below:
 
 * [Azerbaijan](https://www.kapitalbank.az/)
