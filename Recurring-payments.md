@@ -1,9 +1,6 @@
 Recurrent payments that are also known as payments by subscription provide an ability to perform regular money withdrawal from a payer's bank card without re-entering of card details and without participation of a payer for initiation the next payment.
 
-
-<div style="background-color: #AFE9FF; border-left: 6px solid #2482A6; padding: 5px">
 Recurrent payments always begin with the first (setup) payment which requires a payer's card details. It is necessarily needed to familiarize a card holder with the schedule and obtain his consent of direct withdrawal for later regular payments.
-</div>
 
 ## Starting and Stopping Subscriptions
 You can start recurrent payments at any time once a [setup payment](/Filuet.Checkout/Filuet.Checkout-API/Transaction) is done: at the same time, in a week, or in a month. There is the only one restriction: the interval between regular payments, as well as between the starting and the first regular payment, can not exceed one year.
