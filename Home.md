@@ -17,8 +17,8 @@ Filuet.Checkout payment flow consists of several consecutive steps:
 :warning: Contact your manager to get API addresses and issue credentials
 
 1. [Get auth token](/Filuet/Filuet.PaymentGateway/wiki/Authentication)
-2. [Create transaction](/Filuet/Filuet.PaymentGateway/wiki/Transaction)
->2.1. Optional: [recurring payments](https://github.com/Filuet/Filuet.PaymentGateway/wiki/Recurring-payments)
+2. [Create transaction](/Filuet/Filuet.PaymentGateway/wiki/Transaction)<br/>
+2.1. Optional: [Recurring payments](https://github.com/Filuet/Filuet.PaymentGateway/wiki/Recurring-payments)
 3. [Generate Payment link / QR](/Filuet/Filuet.PaymentGateway/wiki/Get-Payment-link-or-QR-with-payment-link)
 4. [Pay by card / by QR](/Filuet/Filuet.PaymentGateway/wiki/Payment)
 5. Send [callback request](/Filuet/Filuet.PaymentGateway/wiki/Callback-and-redirection#callback) to the consumer and schedule long-term confirmation if the consumer doesn't respond
