@@ -30,6 +30,11 @@ Depending on the country of payment, the buyer can be redirected to the web-page
 
 ![image](https://user-images.githubusercontent.com/13364181/200315479-4be926c9-0256-44be-9f5c-4a0d4f01d695.png)
 
+### Russian Federation
+
+| Payment Provider| Checkout page |
+| QIWI | ![image](https://user-images.githubusercontent.com/13364181/200315993-b806f2c9-400a-4b98-b6d2-210f44c2891f.png) | 
+| CloudPayments | ![image](https://user-images.githubusercontent.com/13364181/200316170-5e250729-2559-478a-afdc-a3e1aae674ab.png) |
 
 ### Uzbekistan
 ![image](https://user-images.githubusercontent.com/13364181/153842622-bc9d2fd4-fea7-4f22-9647-53c399f2ec03.png)
