@@ -13,7 +13,7 @@ Call the request below to get Bearer token. The token's validity is for 3 hours:
 >``` json
 >{
 >    "token": "eyJhbGciOiJIUzI1NiIsInR...",
->    "exiration": "2021-09-05T16:32:25.8465464+00:00"
+>    "expiration": "2021-09-05T16:32:25.8465464+00:00"
 >}
 >```
 
