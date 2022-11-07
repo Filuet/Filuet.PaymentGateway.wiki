@@ -24,8 +24,17 @@ Filuet.Checkout payment flow consists of several consecutive steps:
 5. Send [callback request](/Filuet/Filuet.PaymentGateway/wiki/Callback-and-redirection#callback) to the consumer and schedule long-term confirmation if the consumer doesn't respond
 6. [Redirect](/Filuet/Filuet.PaymentGateway/wiki/Callback-and-redirection#redirection) customer browser to your website
 
-![image](https://user-images.githubusercontent.com/13364181/153576832-4def4e70-4653-4941-9849-ae0fa80441c2.png)
-
+```mermaid
+graph TD;
+A[1. [Authentication](/Filuet/Filuet.PaymentGateway/wiki/Authentication)] --> B[2. Create a transaction];
+ B[2. Create a transaction] --> C[3. Get payment link];
+ B[2. Create a transaction] --> F[2.1. Subscribe to recurring payments];
+ F[2.1. Subscribe to recurring payments] --> C[3. Get payment link];
+ C[3. Get payment link] --> D[4. Payment];
+ D[4. Payment] --> E[5. Callback];
+ D[4. Payment] --> H[6. Browser redirection];
+ E[5. Callback] --> E[5. Callback];
+```
 ## Author
 igor.gutsaev@filuet.ru
 <br>
