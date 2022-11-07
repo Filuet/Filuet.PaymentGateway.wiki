@@ -12,7 +12,7 @@
 | country | string | mandatory  | ISO 3166-1 Alpha-2 code of country in which payment is to be charged |
 | type | string | optional | ``` SMS/DMS``` <br>Charge type- single-message-system or dual-message-system.<br>'SMS' by default |
 | description | string | mandatory | Message to show on the checkout page |
-| customerInfo | CustomerPayload | mandatory | Buyer data for identification |
+| customerInfo | [CustomerPayload](https://github.com/Filuet/Filuet.PaymentGateway/wiki/Data-Transfer-Objects#customerpayload) | mandatory | Buyer data for identification |
 | provider | string | optional | Payment prodider identifier (some countries have more than one) |
 | profile | string | optional | Merchant profile identifier (you may more than one Merchant Profiles on demand) |
 | chargeType | string | optional| ``` onetime/initialrecurring ```<br>'onetime' by default.<br>'initialrecurring' to start recurring payments subscription|
