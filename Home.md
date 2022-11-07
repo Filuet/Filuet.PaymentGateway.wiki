@@ -10,7 +10,7 @@ Filuet.Checkout is a payment gateway of Filuet that provides payments in the cou
 * [Indonesia](https://cashlez.com/)
 * [Latvia](https://klix.app/)
 * [Lithuania](https://klix.app/)
-* [Russian Federation]()
+* [Russian Federation](/Filuet/Filuet.PaymentGateway/wiki/Payment#russian-federation)
 * [Uzbekistan](https://business.payme.uz/uz)
 
 ## Payment flow
