@@ -26,7 +26,7 @@ Filuet.Checkout payment flow consists of several consecutive steps:
 
 ```mermaid
 graph TD;
-A[1. [Authentication](/Filuet/Filuet.PaymentGateway/wiki/Authentication)] --> B[2. Create a transaction];
+A[1. Authentication] --> B[2. Create a transaction];
  B[2. Create a transaction] --> C[3. Get payment link];
  B[2. Create a transaction] --> F[2.1. Subscribe to recurring payments];
  F[2.1. Subscribe to recurring payments] --> C[3. Get payment link];
@@ -36,6 +36,6 @@ A[1. [Authentication](/Filuet/Filuet.PaymentGateway/wiki/Authentication)] --> B[
  E[5. Callback] --> E[5. Callback];
 ```
 ## Author
-igor.gutsaev@filuet.ru
+igor.gutsaev@filuet.com
 <br>
 https://github.com/IgorGutsaev
