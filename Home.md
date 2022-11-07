@@ -35,7 +35,3 @@ graph TD;
  D[4. Payment] --> H[6. Browser redirection];
  E[5. Callback] --> E[5. Callback];
 ```
-## Author
-igor.gutsaev@filuet.com
-<br>
-https://github.com/IgorGutsaev
