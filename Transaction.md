@@ -56,6 +56,45 @@
 </p>
 </details>
 
+<details><summary>Initial payment of a recurring series</summary>
+<p>
+
+##### body
+``` json
+{
+   "amount":{
+      "value": 1,
+      "currency": "RUB"
+   },
+   "country": "RU",
+   "customerInfo":{
+      "email": "igor.gutsaev@filuet.com",
+      "code": "7918180560",
+      "fullName": "Foo Bar",
+      "order": "RUZG00000002"
+   },
+   "description": "foo order",
+   "provider": "CloudPayments",
+   "chargeType": "initialrecurring"
+}
+```
+
+##### response
+``` json
+{
+    "id": "982f023f-c1fb-408d-c339-08dac0a95d8d",
+    "state": "pending",
+    "amount": {
+        "value": 1,
+        "currency": "RUB"
+    },
+    "country": "RU",
+    "transactionType": "SMS",
+    "date": "2022-11-07T10:18:07.7910965Z"
+}
+```
+</p>
+</details>
 
 As this request supports idempotency for safely retrying request, append an idempotency key to the Headers and use the same key in the context of the current payment:
 
