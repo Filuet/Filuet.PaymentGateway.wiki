@@ -8,7 +8,7 @@
 
 | Parameter  | Type | Use | Description |
 | ------------- | ------------- | ------------- | ------------- |
-| amount  | MoneyDto  | mandatory | Payment amount |
+| amount  | [MoneyDto](https://github.com/Filuet/Filuet.PaymentGateway/wiki/Data-Transfer-Objects#moneydto) | mandatory | Payment amount |
 | country | string | mandatory  | ISO 3166-1 Alpha-2 code of country in which payment is to be charged |
 | type | string | optional | ``` SMS/DMS``` <br>Charge type- single-message-system or dual-message-system.<br>'SMS' by default |
 | description | string | mandatory | Message to show on the checkout page |
