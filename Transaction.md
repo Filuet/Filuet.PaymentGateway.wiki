@@ -1,42 +1,61 @@
 **Transaction** is an internal [Filuet.Checkout API](https://filuet-checkout-dev.azurewebsites.net/swagger/index.html) entity to store payment details. Payment details can be mandatory and optional depending on the country and the bank. To avoid any transaction payload issues it's recommended to populate as much as possible.
 
-## Create transaction
-
-To create a transaction, call 
+## Begin transaction
 
 `[POST] https://{baseUrl}/api/v1.1/payments/transaction/authorize`
- ##### body
+
+### Parameters
+
+| Parameter  | Type | Use | Description |
+| ------------- | ------------- | ------------- | ------------- |
+| amount  | MoneyDto  | mandatory | Payment amount |
+| country | string | mandatory  | ISO 3166-1 Alpha-2 code of country in which payment is to be charged |
+| type | string | optional | ``` SMS/DMS``` <br>Charge type- single-message-system or dual-message-system.<br>'SMS' by default |
+| description | string | mandatory | Message to show on the checkout page |
+| customerInfo | CustomerPayload | mandatory | Buyer data for identification |
+| provider | string | optional | Payment prodider identifier (some countries have more than one) |
+| profile | string | optional | Merchant profile identifier (you may more than one Merchant Profiles on demand) |
+| chargeType | string | optional| ``` onetime/initialrecurring ```<br>'onetime' by default.<br>'initialrecurring' to start recurring payments subscription|
+
+### Examples
+<details><summary>SMS (single message system) payment</summary>
+<p>
+
+##### body
 ``` json
 {
    "amount":{
-      "value": 1,
-      "currency": "RUB"
+      "value":1.00,
+      "currency":"USD"
    },
-   "country": "RU",
+   "country":"KH",
    "customerInfo":{
-      "email": "igor.gutsaev@filuet.com",
-      "code": "79261234567",
-      "fullName": "Foo Bar",
-      "order": "RUZG00000002"
+      "email":"igor.gutsaev@filuet.ru",
+      "code":"7918180560",
+      "fullName":"Foo Bar",
+      "order":"KH000001014"
    },
-   "description": "foo order"
+   "description":"KH order"
 }
 ```
 
- ##### response
+##### response
 ``` json
 {
     "id": "3994de71-ae6d-4e89-0b55-08d96c83a130", // transaction unique id
     "state": "pending",
     "amount": {
         "value": "1.00",
-        "currency": "AZN"
+        "currency": "USD"
     },
-    "country": "AZ",
+    "country": "KH",
     "transactionType": "SMS",
     "date": "2021-09-01T12:35:50.937952Z"
 }
 ```
+</p>
+</details>
+
 
 As this request supports idempotency for safely retrying request, append an idempotency key to the Headers and use the same key in the context of the current payment:
 
