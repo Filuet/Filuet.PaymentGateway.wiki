@@ -7,8 +7,10 @@ Filuet.Checkout is a payment gateway of Filuet that provides payments in the cou
 * [Cambodia](https://www.payway.com.kh/)
 * [Estonia](https://klix.app/)
 * [Georgia](https://unipay.com/)
+* [Indonesia](https://cashlez.com/)
 * [Latvia](https://klix.app/)
 * [Lithuania](https://klix.app/)
+* [Russian Federation]()
 * [Uzbekistan](https://business.payme.uz/uz)
 
 ## Payment flow
@@ -16,6 +18,7 @@ Filuet.Checkout payment flow consists of several consecutive steps:
 
 1. [Get auth token](/Filuet/Filuet.PaymentGateway/wiki/Authentication)
 2. [Create Transaction](/Filuet/Filuet.PaymentGateway/wiki/Transaction)
+2.1. _Optional_ [Subscribe to recurring payments]()
 3. [Generate Payment link / QR](/Filuet/Filuet.PaymentGateway/wiki/Get-Payment-link-or-QR-with-payment-link)
 4. [Pay by card / by QR](/Filuet/Filuet.PaymentGateway/wiki/Payment)
 5. Send [callback request](/Filuet/Filuet.PaymentGateway/wiki/Callback-and-redirection#callback) to the consumer and schedule long-term confirmation if the consumer doesn't respond
