@@ -33,6 +33,7 @@ Depending on the country of payment, the buyer can be redirected to the web-page
 ### Russian Federation
 
 | Payment Provider| Checkout page |
+|---|---|
 | QIWI | ![image](https://user-images.githubusercontent.com/13364181/200315993-b806f2c9-400a-4b98-b6d2-210f44c2891f.png) | 
 | CloudPayments | ![image](https://user-images.githubusercontent.com/13364181/200316170-5e250729-2559-478a-afdc-a3e1aae674ab.png) |
 
