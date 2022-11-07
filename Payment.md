@@ -26,5 +26,10 @@ Depending on the country of payment, the buyer can be redirected to the web-page
 ### Georgia
 ![image](https://user-images.githubusercontent.com/13364181/153842243-4cd2da69-51a5-449a-acde-4a3560ba678f.png)
 
+### Indonesia
+
+![image](https://user-images.githubusercontent.com/13364181/200315479-4be926c9-0256-44be-9f5c-4a0d4f01d695.png)
+
+
 ### Uzbekistan
 ![image](https://user-images.githubusercontent.com/13364181/153842622-bc9d2fd4-fea7-4f22-9647-53c399f2ec03.png)
