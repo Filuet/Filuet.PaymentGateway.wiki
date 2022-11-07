@@ -18,7 +18,7 @@ Filuet.Checkout payment flow consists of several consecutive steps:
 
 1. [Get auth token](/Filuet/Filuet.PaymentGateway/wiki/Authentication)
 2. [Create transaction](/Filuet/Filuet.PaymentGateway/wiki/Transaction)
-2.1. _Optional_ [Subscribe to recurring payments]()
+>2.1. Optional: [recurring payments](/Filuet/Filuet.PaymentGateway/wiki/RecurringPayments)
 3. [Generate Payment link / QR](/Filuet/Filuet.PaymentGateway/wiki/Get-Payment-link-or-QR-with-payment-link)
 4. [Pay by card / by QR](/Filuet/Filuet.PaymentGateway/wiki/Payment)
 5. Send [callback request](/Filuet/Filuet.PaymentGateway/wiki/Callback-and-redirection#callback) to the consumer and schedule long-term confirmation if the consumer doesn't respond
@@ -26,7 +26,7 @@ Filuet.Checkout payment flow consists of several consecutive steps:
 
 ```mermaid
 graph TD;
-A[1. Authentication] --> B[2. Create a transaction];
+ A[1. Authentication] --> B[2. Create a transaction];
  B[2. Create transaction] --> C[3. Get payment link];
  B[2. Create transaction] --> F[2.1. Subscribe to recurring payments];
  F[2.1. Subscribe to recurring payments] --> C[3. Get payment link];
