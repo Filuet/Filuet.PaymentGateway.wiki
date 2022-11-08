@@ -54,7 +54,7 @@ The consumer must ensure a <u>backend</u> callback uri to receive handle Filuet.
 >    "description": "",
 >    "customerInfo": "",
 >    "idempotencyKey": "22e57c9b-7bcf-4c5a-b8b6-33ffb2b6d401",
->    "method": "Card" // to distinguish between 'Card' and 'Wire' payments
+>    "method": "Card" // to distinguish 'Card' from 'Wire' payments
 >}
 >```
 
