@@ -42,7 +42,7 @@ The consumer must ensure a <u>backend</u> callback uri to track payment status c
 >``` json
 >{
 >    "id": "a31e5007-53c8-420c-61bc-08d9790e8e6d",
->    "state": "approved",
+>    "state": "approved", // notfound, pending, approved, cancelled, declined, refunded, expired, reversed, reserved
 >    "amount": {
 >        "value": 1.00,
 >        "currency": "AZN" 
@@ -57,18 +57,6 @@ The consumer must ensure a <u>backend</u> callback uri to track payment status c
 >    "method": "Card" // to distinguish 'Card' from 'Wire' payments
 >}
 >```
-
-List of possible payment states
-
- - notfound
- - pending
- - approved
- - cancelled
- - declined
- - refunded
- - expired
- - reversed
- - reserved
 
 To specify callback behavior use the request:
 
