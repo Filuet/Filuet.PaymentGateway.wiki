@@ -33,7 +33,7 @@ To specify redirect uri use the request:
 
 ### Callback
 
-The consumer must ensure a <u>backend</u> callback uri to receive handle Filuet.Checkout API payment status change requests:  
+The consumer must ensure a <u>backend</u> callback uri to track payment status changes:  
 
 >```
 >[POST] https://{callbackUri}/
