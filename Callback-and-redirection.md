@@ -58,6 +58,18 @@ The consumer must ensure a <u>backend</u> callback uri to track payment status c
 >}
 >```
 
+List of possible payment states
+
+ - notfound
+ - pending
+ - approved
+ - cancelled
+ - declined
+ - refunded
+ - expired
+ - reversed
+ - reserved
+
 To specify callback behavior use the request:
 
  
