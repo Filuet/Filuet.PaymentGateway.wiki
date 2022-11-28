@@ -58,3 +58,7 @@ After the setup transaction was created user can create a subscription to recurr
     "Created": "2022-11-07T10:08:17.595756+03:00"
 }
 ```
+
+## Cancelling subscription
+
+`[Post] https://{baseUrl}/api/v1/recurring/subscription/cancel/{subbscriptionUid}`
