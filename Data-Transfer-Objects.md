@@ -40,6 +40,34 @@
 }
 ```
 
+# PaymentDto
+
+``` json
+{
+ "id": string, // payment Id
+ "state": string, // payment state. Possible values: pending, approved, cancelled, declined, refunded, expired, reversed, reserved
+ "amount": MoneyDto,
+ "country": string(2), // ISO 3166-1 alpha-2 country code
+ "transactionType": string, // SMS or DMS
+ "date": datetime // payment date and time
+}
+```
+##### example
+
+``` json
+{
+ "id": "531d3f82-6cd0-46ff-03af-08dad9ebc3e8",
+ "state": "approved",
+ "amount": {
+     "value": 3.00,
+     "currency": "RUB"
+ },
+ "country": "RU",
+ "transactionType": "SMS",
+ "date": "2022-12-09T13:46:25.363"
+}
+```
+
 # CustomerDto
 ``` json
 {
