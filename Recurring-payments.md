@@ -12,7 +12,7 @@ After the setup transaction was created user can create a subscription to recurr
  ##### body
 ``` json
 {
-    "initialPaymentUid": "3994de71-ae6d-4e89-0b55-08d96c83a130", // initial payment id from create auth transaction response
+    "initialPaymentUid": "3994de71-ae6d-4e89-0b55-08d96c83a130", // initial payment id from Create transaction response
     "customer": {
         "identifier": "foo", // customer unique identifier in your system
         "email": "foo@bar.baz",
