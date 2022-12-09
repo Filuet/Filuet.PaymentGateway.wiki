@@ -130,10 +130,18 @@ The API pushes callback if any changes in subscription. The [RecurringPaymentsSu
       "period":1,
       "maxPeriods":3
    },
-   "Created":"2022-12-09T11:44:37.399+03:00"
+   "created":"2022-12-09T11:44:37.399+03:00"
 }
 ```
 
 ### On payment charge
 
 The API fires [callback](https://github.com/Filuet/Filuet.PaymentGateway/wiki/Callback-and-redirection#callback) on setup payment and recurring payments
+
+## View subscription
+
+API provides user with subscription details as [RecurringPaymentsSubscriptionDto](https://github.com/Filuet/Filuet.PaymentGateway/wiki/Data-Transfer-Objects#recurringpaymentssubscriptiondto):
+
+`[Get] https://{baseUrl}/api/v1/recurring/subscription/{subscriptionUid}`
+
+List of payments made in the subscription:
