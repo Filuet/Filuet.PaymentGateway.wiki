@@ -106,7 +106,9 @@ The API pushes callback if any changes in subscription. The [RecurringPaymentsSu
 
 `[Post] https://{callbackUrl}/subscription`
 
-##### body
+<details><summary>Example</summary>
+<p>
+
 ``` json
 {
    "uid":"69138f00-595d-4874-e0da-08dad9c189b7",
@@ -134,6 +136,9 @@ The API pushes callback if any changes in subscription. The [RecurringPaymentsSu
 }
 ```
 
+</p>
+</details>
+
 ### On payment charge
 
 The API fires [callback](https://github.com/Filuet/Filuet.PaymentGateway/wiki/Callback-and-redirection#callback) on setup payment and recurring payments
@@ -144,4 +149,72 @@ API provides user with subscription details as [RecurringPaymentsSubscriptionDto
 
 `[Get] https://{baseUrl}/api/v1/recurring/subscription/{subscriptionUid}`
 
-List of payments made in the subscription:
+<details><summary>Example</summary>
+<p>
+
+``` json
+{
+    "uid": "e9761e35-380f-469a-66cd-08dad9ed96c4",
+    "state": "active",
+    "customer": {
+        "identifier": "foo",
+        "email": "foo@bar.baz",
+        "phone": "qux"
+    },
+    "initialPaymentUid": "531d3f82-6cd0-46ff-03af-08dad9ebc3e8",
+    "paymentTokenUid": "437aabc8-0a81-4429-bfcc-08dad9ed96a6",
+    "description": "bar",
+    "amount": {
+        "value": 1.00,
+        "currency": "RUB"
+    },
+    "requireConfirmation": false,
+    "startDate": "2022-12-10T00:00:00+03:00",
+    "timing": {
+        "interval": "day",
+        "period": 1,
+        "maxPeriods": 30
+    },
+    "created": "2022-12-09T16:59:28.626+03:00"
+}
+```
+
+</p>
+</details>
+
+App payments made in the subscription as list of [PaymentDto](https://github.com/Filuet/Filuet.PaymentGateway/wiki/Data-Transfer-Objects#paymentdto):
+
+`[Get] https://{baseUrl}/api/v1/recurring/subscription/payments/{subscriptionUid}`
+
+<details><summary>Example</summary>
+<p>
+
+``` json
+[
+ {
+  "id": "531d3f82-6cd0-46ff-03af-08dad9ebc3e8",
+  "state": "approved",
+  "amount": {
+   "value": 3.00,
+   "currency": "RUB"
+  },
+  "country": "RU",
+  "transactionType": "SMS",
+  "date": "2022-11-05T13:46:25.363"
+ },
+ {
+  "id": "ea8c3015-4705-4eac-bc3d-3961bce7ec3d",
+  "state": "approved",
+  "amount": {
+   "value": 3.00,
+   "currency": "RUB"
+  },
+  "country": "RU",
+  "transactionType": "SMS",
+  "date": "2022-11-06T21:00:04.363"
+ }
+]
+```
+
+</p>
+</details>
