@@ -1,4 +1,4 @@
-`Filuet.Checkout` is a payment gateway of Filuet that provides payments in the countries below:
+`Filuet.Checkout` by Filuet is a payment gateway that provides online payments in the countries below:
 
 * [Azerbaijan](https://www.kapitalbank.az/)
 * [Armenia](https://www.inecobank.am/)
