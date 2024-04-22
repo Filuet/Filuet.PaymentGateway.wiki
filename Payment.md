@@ -38,4 +38,10 @@ Depending on the country of payment, the buyer can be redirected to the web-page
 | CloudPayments | ![image](https://user-images.githubusercontent.com/13364181/200316170-5e250729-2559-478a-afdc-a3e1aae674ab.png) |
 
 ### Uzbekistan
-![image](https://user-images.githubusercontent.com/13364181/153842622-bc9d2fd4-fea7-4f22-9647-53c399f2ec03.png)
+
+| Payment Provider| Checkout page |
+|---|---|
+| Payme | ![image](https://user-images.githubusercontent.com/13364181/153842622-bc9d2fd4-fea7-4f22-9647-53c399f2ec03.png) | 
+| OFB | ![image](https://github.com/Filuet/Filuet.PaymentGateway/assets/13364181/a020117b-bffc-4787-948d-154f47457eb5) |
+
+
