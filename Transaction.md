@@ -1,4 +1,4 @@
-**Transaction** is an internal [Filuet.Checkout API](https://filuet-checkout-dev.azurewebsites.net/swagger/index.html) entity to store payment details. Payment details can be mandatory and optional depending on the country and the bank. To avoid any transaction payload issues it's recommended to populate as much as possible.
+**Transaction** is an internal [Filuet.Pay API](https://filuet-payment-gateway-dev.azurewebsites.net/swagger/index.html) entity to store payment details. Payment details may be required or optional, depending on the country and the payment service.
 
 ## Begin transaction
 
@@ -112,5 +112,3 @@ As this request supports idempotency for safely retrying request, append an idem
 |**Expired**|The waiting time for payment has expired|
 |**Reserved**|funds reserved and awaiting to be captured (two-step payments)|
 |**Reversed**|funds reservation withdrawn (two-step payments)|
-
-When the response is received, use ```trancaction.id``` to [get payment link](/Filuet.PaymentGateway/wiki/).
