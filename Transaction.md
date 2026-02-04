@@ -103,6 +103,7 @@ As this request supports idempotency for safely retrying request, append an idem
 ## Transaction statuses
 
 |Status|Description|
+|--|--|
 |**Pending**|Created and awaiting payment|
 |**Approved**|Money deducted|
 |**Declined**|Bank declined transaction|
