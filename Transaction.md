@@ -115,7 +115,7 @@ As this request supports idempotency for safely retrying request, append an idem
 
 ## Payment methods
 
-Indicates which payment option was chosen during payment process as most payment system providers offer more than 1: Credit Card/Wire payment/QR...
+Indicates which payment option was selected during payment process as most payment system providers offer more than 1: Credit Card/Wire payment/QR...
 
 |Method|Description|
 |--|--|
