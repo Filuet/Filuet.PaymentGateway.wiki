@@ -104,11 +104,11 @@ As this request supports idempotency for safely retrying request, append an idem
 
 |Status|Description|
 |--|--|
-|**Pending**|Created and awaiting payment|
-|**Approved**|Money deducted|
-|**Declined**|Bank declined transaction|
-|**Cancelled**|Cancelled by customer|
-|**Refunded**|Payment is fully or partially refunded|
-|**Expired**|The waiting time for payment has expired|
-|**Reserved**|funds reserved and awaiting to be captured (two-step payments)|
-|**Reversed**|funds reservation withdrawn (two-step payments)|
+|**pending**|Created and awaiting payment|
+|**approved**|Money deducted|
+|**declined**|Bank declined transaction|
+|**cancelled**|Cancelled by customer|
+|**refunded**|Payment is fully or partially refunded|
+|**expired**|The waiting time for payment has expired|
+|**reserved**|funds reserved and awaiting to be captured (two-step payments)|
+|**reversed**|funds reservation withdrawn (two-step payments)|
