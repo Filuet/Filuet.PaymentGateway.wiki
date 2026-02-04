@@ -112,3 +112,18 @@ As this request supports idempotency for safely retrying request, append an idem
 |**expired**|The waiting time for payment has expired|
 |**reserved**|funds reserved and awaiting to be captured (two-step payments)|
 |**reversed**|funds reservation withdrawn (two-step payments)|
+
+## Payment methods
+
+Indicates which payment option was chosen during payment process as most payment system providers offer more than 1: Credit Card/Wire payment/QR...
+
+|Method|Description|
+|--|--|
+|Card|Electronic funds transfer with CC|
+|Wire|WIRE bank transfers|
+|UPI|UPI method (in India)|
+|UPI QR|UPI QR (in India)]
+|Netbank|Netbanking|
+|Unknown|Payment provider doesn't share payment method|
+|Mobile|Mobile payments|
+|Wallet|Virtual wallet|
