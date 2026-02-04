@@ -113,4 +113,4 @@ As this request supports idempotency for safely retrying request, append an idem
 |**Reserved**|funds reserved and awaiting to be captured (two-step payments)|
 |**Reversed**|funds reservation withdrawn (two-step payments)|
 
-When the response is received, use ```trancaction.id``` to [get payment link](/Filuet.PaymentGateway/Filuet.Checkout-API/Payment-link).
+When the response is received, use ```trancaction.id``` to [get payment link](/Filuet.PaymentGateway/wiki/).
