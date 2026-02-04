@@ -100,13 +100,16 @@ As this request supports idempotency for safely retrying request, append an idem
 
 ![image](https://user-images.githubusercontent.com/13364181/153592321-d358cedf-13ac-4ea2-88cb-d0d641cefeb7.png)
 
-## Transaction states
+## Transaction statuses
 
-There are 5 states of transaction:
-- Pending
-- Succeeded
-- Declined
-- Cancelled
-- Refunded
+|Status|Description|
+|**Pending**|Created and awaiting payment|
+|**Approved**|Money deducted|
+|**Declined**|Bank declined transaction|
+|**Cancelled**|Cancelled by customer|
+|**Refunded**|Payment is fully or partially refunded|
+|**Expired**|The waiting time for payment has expired|
+|**Reserved**|funds reserved and awaiting to be captured (two-step payments)|
+|**Reversed**|funds reservation withdrawn (two-step payments)|
 
-When the response is received, use ```trancaction.id``` to [get payment link](/Filuet.Checkout/Filuet.Checkout-API/Payment-link).
+When the response is received, use ```trancaction.id``` to [get payment link](/Filuet.PaymentGateway/Filuet.Checkout-API/Payment-link).
