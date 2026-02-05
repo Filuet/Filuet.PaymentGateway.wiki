@@ -14,7 +14,7 @@ The payment process consists of several steps:
 2.1. Optional: [Setting up recurring payments](https://github.com/Filuet/Filuet.PaymentGateway/wiki/Recurring-payments)
 3. [Generate Payment link / QR](/Filuet/Filuet.PaymentGateway/wiki/Get-Payment-link-or-QR-with-payment-link)
 4. Pay by card / with QR on the payment provider's page
-5. Process the [callback ](/Filuet/Filuet.PaymentGateway/wiki/Callback-and-redirection#callback) with the payment result
+5. Process the [Callback](/Filuet/Filuet.PaymentGateway/wiki/Callback-and-redirection#callback)
 
 ```mermaid
 graph TD;
