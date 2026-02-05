@@ -7,7 +7,7 @@ You can start recurring payments at any time once a [setup payment](/Filuet.Paym
 
 When the transaction is ready, a subscription to recurrent payments must be created.
 
-`[Post] https://{baseUrl}/api/v1/recurring/subscription`
+`[Post] https://{apiUrl}/api/v1/recurring/subscription`
 
 For that you have to add the next parameters:
 
@@ -97,7 +97,7 @@ For that you have to add the next parameters:
 
 To cancel subscription send the request below with subscription Id as argument:
 
-`[Post] https://{baseUrl}/api/v1/recurring/subscription/cancel/{subscriptionUid}`
+`[Post] https://{apiUrl}/api/v1/recurring/subscription/cancel/{subscriptionUid}`
 
 ## Notifications
 
@@ -147,7 +147,7 @@ The API fires [callback](https://github.com/Filuet/Filuet.PaymentGateway/wiki/Ca
 
 API provides user with subscription details as [RecurringPaymentsSubscriptionDto](https://github.com/Filuet/Filuet.PaymentGateway/wiki/Data-Transfer-Objects#recurringpaymentssubscriptiondto):
 
-`[Get] https://{baseUrl}/api/v1/recurring/subscription/{subscriptionUid}`
+`[Get] https://{apiUrl}/api/v1/recurring/subscription/{subscriptionUid}`
 
 <details><summary>Example</summary>
 <p>
@@ -184,7 +184,7 @@ API provides user with subscription details as [RecurringPaymentsSubscriptionDto
 
 App payments made in the subscription as list of [PaymentDto](https://github.com/Filuet/Filuet.PaymentGateway/wiki/Data-Transfer-Objects#paymentdto):
 
-`[Get] https://{baseUrl}/api/v1/recurring/subscription/payments/{subscriptionUid}`
+`[Get] https://{apiUrl}/api/v1/recurring/subscription/payments/{subscriptionUid}`
 
 <details><summary>Example</summary>
 <p>
