@@ -1,6 +1,6 @@
-Filuet.Checkout API generates a payment link or QR code by request depending on the [transaction](/Filuet/Filuet.PaymentGateway/wiki/Transaction) payload.
+Filuet.Pay API generates a payment link or QR code by request depending on the [payment](/Filuet/Filuet.PaymentGateway/wiki/Payment) payload.
 
->`[GET] https://{baseUrl}/api/v1/payments/transaction/pay/{transaction.id}`
+>`[GET] https://{apiUrl}/api/v1/payments/transaction/pay/{payment.id}`
 > ##### response
 >``` json
 >{
@@ -10,6 +10,6 @@ Filuet.Checkout API generates a payment link or QR code by request depending on 
 
 or
 
->`[GET] https://{baseUrl}/api/v1/payments/transaction/qr/{transaction.id}`
+>`[GET] https://{apiUrl}/api/v1/payments/transaction/qr/{payment.id}`
 > ##### response
 ![image](https://user-images.githubusercontent.com/13364181/153840397-24e39d8b-020f-47d2-ada2-cb82d450ff43.png)
