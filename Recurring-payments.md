@@ -3,9 +3,9 @@ Recurring payments that are also known as payments by subscription provide an ab
 Recurrent payments always begin with the first (setup) payment which requires a payer's card details. It is necessarily needed to familiarize a card holder with the schedule and obtain his consent of direct withdrawal for later regular payments.
 
 ## Initiate a new subscription
-You can start recurring payments at any time once a [setup payment](/Filuet.Checkout/Filuet.Checkout-API/Transaction) is done: at the same time, in a week, or in a month. There is the only one restriction: the interval between regular payments, as well as between the starting and the first regular payment, can not exceed one year.
+You can start recurring payments at any time once a [setup payment](/Filuet.PaymentGateway/Filuet.PaymentGateway-API/Payment) is done: at the same time, in a week, or in a month. There is the only one restriction: the interval between regular payments, as well as between the starting and the first regular payment, can not exceed one year.
 
-When [setup transaction](https://github.com/Filuet/Filuet.PaymentGateway/wiki/Transaction) is done, user can create a subscription to recurrent payments.
+When the transaction is ready, a subscription to recurrent payments must be created.
 
 `[Post] https://{baseUrl}/api/v1/recurring/subscription`
 
