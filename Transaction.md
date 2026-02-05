@@ -1,8 +1,8 @@
-**Payment** in the paradigm of Filuet.Pay (FP) is a link to a real bank transaction. This means that when you create a payment in FP, you are not initiating a real payment transaction. In this step, you simply provide the payment parameters to FP. The real payment transaction will only be created when you generate a payment link or a payment QR code. Only at this stage will our system determine the appropriate payment service according to the request.
+**Payment** in the paradigm of Filuet.Pay (FP) is a link to a real bank transaction. This means that when you create a payment in FP, you are not initiating a real payment transaction. In this step, you simply provide the payment parameters to FP. The real payment transaction will only be created when you [generate a payment link or a payment QR code](https://github.com/Filuet/Filuet.PaymentGateway/wiki/Get-Payment-link-or-QR-with-payment-link). Only at this stage will our system determine the appropriate payment service according to the request.
 
 ## Begin transaction
 
-`[POST] https://{baseUrl}/api/v1.1/payments/transaction/authorize`
+`[POST] https://{apiUrl}/api/v1.1/payments/transaction/authorize`
 
 ### Parameters
 
