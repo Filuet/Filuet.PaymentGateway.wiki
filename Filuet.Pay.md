@@ -8,7 +8,7 @@ Username/password: contact your manager to get access
 ## Payment flow
 The payment process consists of several steps:
 
-0. Set up [Callback and Redirect](/Filuet/Filuet.PaymentGateway/wiki/Callback-and-redirection#redirection) url
+0. Set up [Callback and Redirect url](/Filuet/Filuet.PaymentGateway/wiki/Callback-and-redirection#redirection)
 1. [Get authentication token](/Filuet/Filuet.PaymentGateway/wiki/Authentication)
 2. [Initialize a new payment](/Filuet/Filuet.PaymentGateway/wiki/Payment)<br/>
 2.1. Optional: [Setting up recurring payments](https://github.com/Filuet/Filuet.PaymentGateway/wiki/Recurring-payments)
