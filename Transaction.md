@@ -1,4 +1,4 @@
-**Transaction** is an internal [Filuet.Pay API](https://filuet-payment-gateway-dev.azurewebsites.net/swagger/index.html) entity to store payment details. Payment details may be required or optional, depending on the country and the payment service.
+**Payment** in the paradigm of Filuet.Pay (FP) is a link to a real bank transaction. This means that when you create a payment in FP, you are not initiating a real payment transaction. In this step, you simply provide the payment parameters to FP. The real payment transaction will only be created when you generate a payment link or a payment QR code. Only at this stage will our system determine the appropriate payment service according to the request.
 
 ## Begin transaction
 
