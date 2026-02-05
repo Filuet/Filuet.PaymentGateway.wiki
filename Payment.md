@@ -18,7 +18,7 @@
 | chargeType | string | optional| ``` onetime/initialrecurring ```<br>'onetime' is the default.<br>'initialrecurring' to start recurring payments subscription|
 
 ### Examples
-<details><summary>1-step (a.k.a. single message system) payment</summary>
+<details><summary>1-step payment (a.k.a. single message system)</summary>
 <p>
 
 ##### body
