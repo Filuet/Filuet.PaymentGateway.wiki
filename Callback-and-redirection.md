@@ -23,7 +23,7 @@ See how to [set redirect URI](https://documenter.getpostman.com/view/33984706/2s
 
 ### Callback
 
-Filuet.Pay fires a callback when payment status changes:
+Filuet.Pay fires a callback when the payment status changes:
 
 >```
 >[POST] https://{callbackUri}
