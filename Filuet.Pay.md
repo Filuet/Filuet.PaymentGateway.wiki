@@ -10,7 +10,7 @@ The payment process consists of several steps:
 
 0. Set up [Callback and Redirect](/Filuet/Filuet.PaymentGateway/wiki/Callback-and-redirection#redirection) url
 1. [Get authentication token](/Filuet/Filuet.PaymentGateway/wiki/Authentication)
-2. [Initialize payment transaction](/Filuet/Filuet.PaymentGateway/wiki/Transaction)<br/>
+2. [Initialize payment](/Filuet/Filuet.PaymentGateway/wiki/Transaction)<br/>
 2.1. Optional: [Setting up recurring payments](https://github.com/Filuet/Filuet.PaymentGateway/wiki/Recurring-payments)
 3. [Generate Payment link / QR](/Filuet/Filuet.PaymentGateway/wiki/Get-Payment-link-or-QR-with-payment-link)
 4. [Pay by card / with QR](/Filuet/Filuet.PaymentGateway/wiki/Payment)
