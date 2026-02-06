@@ -20,11 +20,11 @@ The payment process consists of several steps:
 
 ```mermaid
 graph TD;
- A[1. Authentication] --> B[2. Create a transaction];
- B[2. Create payment] --> C[3. Get payment link];
- B[2. Create payment] --> F[2.1. Subscribe to recurring payments];
- F[2.1. Subscribe to recurring payments] --> C[3. Get payment link];
- C[3. Get payment link] --> D[4. Payment];
+ A[1. Authentication] --> B[2. Create a payment];
+ B[2. Create a payment] --> C[3. Generate Payment link / QR];
+ B[2. Create a payment] --> F[2.1. Subscribe to recurring payments];
+ F[2.1. Subscribe to recurring payments] --> C[3. Generate Payment link / QR];
+ C[3. Generate Payment link / QR] --> D[4. Payment];
  D[4. Payment] --> E[5. Callback];
  D[4. Payment] --> H[6. Browser redirection];
  E[5. Callback] --> E[5. Callback];
