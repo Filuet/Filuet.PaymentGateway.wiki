@@ -5,7 +5,8 @@
 Api url: https://filuet-payment-gateway-dev.azurewebsites.net<br/>
 Username/password: contact your manager to get access
 
-Try [Postman collection](https://documenter.getpostman.com/view/33984706/2sBXc7L4mM)
+Try [Postman collection](https://documenter.getpostman.com/view/33984706/2sBXc7L4mM).
+Check Filuet.Pay [SDK](https://www.nuget.org/packages/Filuet.Pay.SDK/)
 
 ## Payment flow
 The payment process consists of several steps:
